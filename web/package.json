@@ -10,8 +10,8 @@
     "check:css": "node ../scripts/check-css-vars.mjs"
   },
   "dependencies": {
-    "d3-force": "^3.0.0",
-    "d3-geo": "^3.1.1",
+    "d3-force": "^3.0.1",
+    "d3-geo": "^3.1.2",
     "preact": "^10.29.8",
     "topojson-client": "^3.1.0",
     "world-atlas": "^2.0.2"
@@ -21,7 +21,7 @@
     "@types/d3-force": "^3.0.10",
     "@types/d3-geo": "^3.1.1",
     "@types/topojson-client": "^3.1.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   }
 }
